@@ -106,6 +106,7 @@ python main.py
 
 ## 🧪 Metodologia
 
+O componente curricular é desenvolvido por meio de aulas expositivas dialogadas e atividades práticas, com resolução de problemas, trabalhos individuais e em grupo, laboratórios, estudo dirigido e uso de tecnologias educacionais.
 
 A avaliação considera participação, frequência, colaboração e o desenvolvimento de atividades escritas e práticas, trabalhos e apresentações.
 
